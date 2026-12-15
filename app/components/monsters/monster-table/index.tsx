@@ -1,28 +1,23 @@
 import { ColDef } from "ag-grid-community";
-import { useState } from "react";
 import Table from "../../ui/table";
 import { useGetMonsters } from "../../../hooks/useGetMonsters";
+import { MonsterProps } from "../monster-card/props";
 
-interface RowData {
-  name: string;
-  species: string;
-  weaknesses: any;
-  resistances: any;
-}
+type RowData = Pick<MonsterProps, "name" | "species" | "weaknesses"> & {
+  resistances?: unknown;
+};
+
+// Column Definitions: Defines the columns to be displayed.
+const colDefs: ColDef<RowData>[] = [
+  { field: "name" },
+  { field: "species" },
+  { field: "weaknesses" },
+  { field: "resistances" },
+];
 
 const MonsterTable = () => {
   // TODO: display a table of monsters
   const { data: monsters, isLoading, error } = useGetMonsters();
-
-  const [rowData, setRowData] = useState<RowData[]>(monsters);
-
-  // Column Definitions: Defines the columns to be displayed.
-  const [colDefs, setColDefs] = useState<ColDef<RowData>[]>([
-    { field: "name" },
-    { field: "species" },
-    { field: "weaknesses" },
-    { field: "resistances" },
-  ]);
 
   // TODO: display a loading and error component
   if (isLoading) return <div>Loading...</div>;
@@ -30,7 +25,7 @@ const MonsterTable = () => {
 
   return (
     <div style={{ height: 500 }}>
-      <Table rowData={rowData} colDefs={colDefs} />
+      <Table<RowData> rowData={monsters ?? []} colDefs={colDefs} />
     </div>
   );
 };
