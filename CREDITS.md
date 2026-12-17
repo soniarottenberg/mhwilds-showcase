@@ -23,7 +23,7 @@ Les icônes d'éléments sont des composants React (`FireIcon`, `WaterIcon`, `Th
 `dragon`) :
 
 ```tsx
-import { elementIcons } from "../components/icons/elements";
+import { elementIcons } from "@/components/icons/elements";
 
 const Icon = elementIcons[weakness.element];
 <Icon className='size-4 text-sky-300' />;
