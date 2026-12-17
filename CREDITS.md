@@ -8,20 +8,30 @@ public/
 │   ├── monsters/
 │   │   └── renders/      # rendus HD des monstres, fond transparent (WebP)
 │   └── habitats/         # captures des 5 habitats, utilisées floutées en fond (WebP)
-└── icons/
-    └── elements/         # pictos des éléments (SVG, fill="currentColor")
+
+app/components/icons/
+└── elements/             # pictos des éléments en composants React (fill="currentColor")
 ```
 
 Les fichiers sont nommés en kebab-case à partir du nom **anglais** renvoyé par l'API
 (`https://wilds.mhdb.io/en/monsters`) : `Rey Dau` → `rey-dau.webp`,
 `Ruins of Wyveria` → `ruins-of-wyveria.webp`.
 
-Les icônes d'éléments reprennent les clés de l'API : `fire`, `water`, `thunder`, `ice`, `dragon`.
-Leur couleur se règle en CSS (`color`), car elles utilisent `currentColor`.
+Les icônes d'éléments sont des composants React (`FireIcon`, `WaterIcon`, `ThunderIcon`, `IceIcon`,
+`DragonIcon`). Ils acceptent toutes les props d'un `<svg>`, et leur couleur se règle en CSS (`color`, ou
+`text-…` avec Tailwind). `elementIcons` les associe aux clés de l'API (`fire`, `water`, `thunder`, `ice`,
+`dragon`) :
+
+```tsx
+import { elementIcons } from "../components/icons/elements";
+
+const Icon = elementIcons[weakness.element];
+<Icon className='size-4 text-sky-300' />;
+```
 
 ## Sources
 
-- **Rendus des monstres et captures des habitats** : © CAPCOM, *Monster Hunter Wilds*.
+- **Rendus des monstres et captures des habitats** : © CAPCOM, _Monster Hunter Wilds_.
   Récupérés sur le [Monster Hunter Wiki (Fandom)](https://monsterhunter.fandom.com/).
   Projet de fan non commercial, sans lien avec Capcom.
 - **Icônes d'éléments** : [game-icons.net](https://game-icons.net/), licence
