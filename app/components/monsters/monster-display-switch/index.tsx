@@ -1,6 +1,6 @@
 import { LayoutGrid, Rows3 } from "lucide-react";
-import ButtonIcon from "../../ui/button-icon";
-import { useMonsterDisplayStore } from "../../../store/monster-display-store";
+import ButtonIcon from "@/components/ui/button-icon";
+import { useMonsterDisplayStore } from "@/store/monster-display-store";
 
 const MonsterDisplaySwitch = () => {
   const { display, setDisplay } = useMonsterDisplayStore();

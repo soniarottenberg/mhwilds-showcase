@@ -1,5 +1,5 @@
-import { useMonsterStore } from "../../../store/monster-search-store";
-import Search from "../../ui/search";
+import { useMonsterStore } from "@/store/monster-search-store";
+import Search from "@/components/ui/search";
 
 const MonsterSearch = () => {
   const { searchTerm, setSearchTerm } = useMonsterStore();
