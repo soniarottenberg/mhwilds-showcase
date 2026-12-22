@@ -1,8 +1,8 @@
 import { useMemo } from "react";
-import { WeaknessProps } from "../../monster-card/props";
-import Tag from "../../../ui/tag";
+import { WeaknessProps } from "@/components/monsters/monster-card/props";
+import Tag from "@/components/ui/tag";
 
-const MonsterStatusWeaknessCell = ({ weaknesses }: { weaknesses: WeaknessProps[] }) => {
+const MonsterStatusWeaknessCell = ({ value: weaknesses }: { value: WeaknessProps[] }) => {
   const statusWeaknessList = useMemo(() => {
     return weaknesses
       .filter((weakness) => !!weakness.status)

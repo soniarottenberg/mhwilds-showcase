@@ -1,5 +1,5 @@
 import { useQuery } from "@tanstack/react-query";
-import { Monster } from "../components/monsters/monster-card/props";
+import { MonsterProps as Monster } from "@/components/monsters/monster-card/props";
 
 async function getMonsters(): Promise<Monster[]> {
   const res = await fetch("https://wilds.mhdb.io/en/monsters");

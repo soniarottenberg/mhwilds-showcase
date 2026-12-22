@@ -1,9 +1,9 @@
 import { useMemo } from "react";
-import { WeaknessProps } from "../../monster-card/props";
-import Tag from "../../../ui/tag";
+import { WeaknessProps } from "@/components/monsters/monster-card/props";
+import Tag from "@/components/ui/tag";
 
-const MonsterElementWeaknessCell = ({ weaknesses }: { weaknesses: WeaknessProps[] }) => {
-  const statusWeaknessList = useMemo(() => {
+const MonsterElementWeaknessCell = ({ value: weaknesses }: { value: WeaknessProps[] }) => {
+  const elementWeaknessList = useMemo(() => {
     return weaknesses
       .filter((weakness) => !!weakness.element)
       .map((weakness) => {
@@ -28,7 +28,7 @@ const MonsterElementWeaknessCell = ({ weaknesses }: { weaknesses: WeaknessProps[
 
   return (
     <div className='flex items-center gap-2 h-full'>
-      {statusWeaknessList.map((weakness) => (
+      {elementWeaknessList.map((weakness) => (
         <Tag key={weakness.id} color={tagColor[weakness.element]}>
           <span className='capitalize'>{weakness.element}</span>
         </Tag>
