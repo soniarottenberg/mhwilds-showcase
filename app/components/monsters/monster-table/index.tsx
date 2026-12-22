@@ -9,6 +9,9 @@ import MonsterStatusWeaknessCell from "./monster-status-weakness-cell";
 
 type RowData = Pick<MonsterProps, "name" | "species" | "weaknesses" | "resistances">;
 
+const formatNames = ({ value }: { value?: { element?: string; status?: string; effect?: string }[] }) =>
+  value?.map(({ element, status, effect }) => element ?? status ?? effect).join(", ") ?? "";
+
 // Column Definitions: Defines the columns to be displayed.
 const colDefs: ColDef<RowData>[] = [
   { field: "name" },
@@ -16,7 +19,9 @@ const colDefs: ColDef<RowData>[] = [
   {
     field: "weaknesses",
     headerName: "Status Weaknesses",
-    minWidth: 200,
+    flex: 1,
+    minWidth: 540,
+    valueFormatter: formatNames,
     cellRenderer: MonsterStatusWeaknessCell,
   },
   {
@@ -24,12 +29,12 @@ const colDefs: ColDef<RowData>[] = [
     field: "weaknesses",
     headerName: "Element Weaknesses",
     minWidth: 200,
+    valueFormatter: formatNames,
     cellRenderer: MonsterElementWeaknessCell,
   },
   {
     field: "resistances",
-    valueFormatter: ({ value }) =>
-      (value as RowData["resistances"])?.map((r) => r.element ?? r.status ?? r.effect).join(", ") ?? "",
+    valueFormatter: formatNames,
   },
 ];
 
