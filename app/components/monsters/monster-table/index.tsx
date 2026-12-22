@@ -1,7 +1,11 @@
 import { ColDef } from "ag-grid-community";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import Table from "../../ui/table";
 import { useGetMonsters } from "../../../hooks/useGetMonsters";
+import MonsterWeaknessCell from "./monster-status-weakness-cell";
+import MonsterElementWeaknessCell from "./monster-element-weakness-cell";
+import MonsterStatusWeaknessCell from "./monster-status-weakness-cell";
+import { useMonsterStore } from "../../../store/monster-search-store";
 
 interface RowData {
   name: string;
@@ -13,15 +17,41 @@ interface RowData {
 const MonsterTable = () => {
   // TODO: display a table of monsters
   const { data: monsters, isLoading, error } = useGetMonsters();
+  const { searchTerm } = useMonsterStore();
+  console.log("searchTerm", searchTerm);
 
-  const [rowData, setRowData] = useState<RowData[]>(monsters);
+  const filteredMonsters = useMemo(() => {
+    return monsters?.filter((monster) => {
+      return monster.name.toLowerCase().includes(searchTerm.toLowerCase());
+    });
+  }, [monsters, searchTerm]);
 
   // Column Definitions: Defines the columns to be displayed.
-  const [colDefs, setColDefs] = useState<ColDef<RowData>[]>([
+  const [colDefs] = useState<ColDef<RowData>[]>([
     { field: "name" },
     { field: "species" },
-    { field: "weaknesses" },
-    { field: "resistances" },
+    {
+      field: "weaknesses",
+      headerName: "Status Weaknesses",
+      minWidth: 200,
+      cellRenderer: (params) => {
+        return <MonsterStatusWeaknessCell weaknesses={params.value} />;
+      },
+    },
+    {
+      field: "weaknesses",
+      headerName: "Element Weaknesses",
+      minWidth: 200,
+      cellRenderer: (params) => {
+        return <MonsterElementWeaknessCell weaknesses={params.value} />;
+      },
+    },
+    {
+      field: "resistances",
+      cellRenderer: (params) => {
+        return <div>{params.value.map((resistance: string) => resistance).join(", ")}</div>;
+      },
+    },
   ]);
 
   // TODO: display a loading and error component
@@ -30,7 +60,7 @@ const MonsterTable = () => {
 
   return (
     <div style={{ height: 500 }}>
-      <Table rowData={rowData} colDefs={colDefs} />
+      <Table rowData={filteredMonsters} colDefs={colDefs} />
     </div>
   );
 };

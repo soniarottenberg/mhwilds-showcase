@@ -1,4 +1,4 @@
-interface WeaknessProps {
+export interface WeaknessProps {
   element: string;
   status: string;
   effect: string;
