@@ -16,6 +16,10 @@ export const reyDau: MonsterProps = {
     { id: 6, element: null, status: null, effect: "flash", level: 1 },
     { id: 7, element: null, status: null, effect: "stun", level: 1 },
   ],
+  resistances: [
+    { id: 1, element: "thunder" },
+    { id: 2, effect: "noise" },
+  ],
 };
 
 export const nerscylla: MonsterProps = {
@@ -28,5 +32,10 @@ export const nerscylla: MonsterProps = {
     { id: 1, element: "thunder", status: null, effect: null, level: 1 },
     { id: 2, element: "fire", status: null, effect: null, level: 1 },
     { id: 3, element: null, status: "paralysis", effect: null, level: 3 },
+  ],
+  resistances: [
+    { id: 1, element: "water" },
+    { id: 2, element: "dragon" },
+    { id: 3, effect: "noise" },
   ],
 };

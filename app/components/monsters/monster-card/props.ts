@@ -1,9 +1,16 @@
-interface WeaknessProps {
+export interface WeaknessProps {
   element: string;
   status: string;
   effect: string;
   level: number;
   id: number;
+}
+
+export interface ResistanceProps {
+  id: number;
+  element?: string;
+  status?: string;
+  effect?: string;
 }
 
 export interface MonsterProps {
@@ -13,4 +20,5 @@ export interface MonsterProps {
   size: string;
   description: string;
   weaknesses: WeaknessProps[];
+  resistances: ResistanceProps[];
 }
