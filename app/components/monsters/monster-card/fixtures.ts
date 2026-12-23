@@ -20,6 +20,7 @@ export const reyDau: MonsterProps = {
     { id: 1, element: "thunder" },
     { id: 2, effect: "noise" },
   ],
+  locations: [{ name: "Windward Plains" }],
 };
 
 export const nerscylla: MonsterProps = {
@@ -38,4 +39,43 @@ export const nerscylla: MonsterProps = {
     { id: 2, element: "dragon" },
     { id: 3, effect: "noise" },
   ],
+  locations: [{ name: "Oilwell Basin" }, { name: "Ruins of Wyveria" }, { name: "Iceshard Cliffs" }],
 };
+
+const createMonster = (
+  id: number,
+  name: string,
+  species: string,
+  elements: string[],
+  locations: string[],
+): MonsterProps => ({
+  id,
+  name,
+  species,
+  size: "large",
+  description: "",
+  weaknesses: elements.map((element, index) => ({ id: index, element, status: null, effect: null, level: 1 })),
+  resistances: [],
+  locations: locations.map((location) => ({ name: location })),
+});
+
+/** Les 8 cartes de la maquette Figma, dans le même ordre. */
+export const bestiary: MonsterProps[] = [
+  reyDau,
+  createMonster(25, "Uth Duna", "leviathan", ["thunder"], ["Scarlet Forest"]),
+  createMonster(26, "Jin Dahaad", "leviathan", ["fire"], ["Iceshard Cliffs"]),
+  createMonster(20, "Arkveld", "flying-wyvern", ["dragon"], ["Oilwell Basin", "Ruins of Wyveria"]),
+  createMonster(12, "Balahara", "leviathan", ["thunder"], ["Windward Plains"]),
+  nerscylla,
+  createMonster(7, "Gore Magala", "demi-elder", ["fire", "dragon"], ["Ruins of Wyveria", "Iceshard Cliffs"]),
+  createMonster(29, "Rathalos", "flying-wyvern", ["dragon"], ["Oilwell Basin", "Scarlet Forest"]),
+];
+
+/** Monstre sans rendu dans public/images/monsters/renders, avec un nom long. */
+export const guardianEbonyOdogaron = createMonster(
+  28,
+  "Guardian Ebony Odogaron",
+  "construct",
+  ["water"],
+  ["Ruins of Wyveria"],
+);

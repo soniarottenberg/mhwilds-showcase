@@ -23,7 +23,7 @@ const MonsterList = () => {
   if (error) return <div>Error: ...</div>;
 
   return (
-    <div className='grid grid-cols-4 gap-4'>
+    <div className='grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4 lg:gap-6'>
       {filteredMonsters.map((monster) => (
         <MonsterCard key={monster.id} monster={monster} />
       ))}

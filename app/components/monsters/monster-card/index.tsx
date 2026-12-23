@@ -1,29 +1,84 @@
-import { useMemo } from "react";
+import classNames from "classnames";
+import Image from "next/image";
+import { Element, elementIcons } from "@/components/icons/elements";
+import { anton } from "@/fonts";
+import { getHabitatSrc, getRenderSrc } from "./assets";
+import ElementWeaknessChip from "./element-weakness-chip";
+import { speciesLabels } from "./labels";
 import { MonsterProps } from "./props";
 
+const IMAGE_SIZES = "(min-width: 1024px) 25vw, 50vw";
+
+/** Taille du nom en % de la largeur de la carte, réduite pour que le mot le plus long tienne sur une ligne. */
+const getNameSize = (name: string) => {
+  const longestWord = Math.max(
+    ...name.split(/[\s-]/).map((word) => word.length + 0.6 * (word.match(/[mw]/gi)?.length ?? 0)),
+  );
+  return `${Math.min(27.8, 188 / longestWord)}cqw`;
+};
+
 const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
-  const weaknesses = useMemo(() => {
-    return monster?.weaknesses.map((weakness) => {
-      return {
-        element: weakness.element,
-        status: weakness.status,
-        effect: weakness.effect,
-        level: weakness.level,
-        id: weakness.id,
-      };
-    });
-  }, [monster]);
+  const habitatSrc = getHabitatSrc(monster);
+  const renderSrc = getRenderSrc(monster);
+  const elements = monster.weaknesses
+    .map((weakness) => weakness.element)
+    .filter((element): element is Element => element in elementIcons);
 
   return (
-    <div className='border-2 border-gray-300 rounded-md p-4'>
-      <h2 className='font-semibold'>{monster?.name}</h2>
-      {weaknesses.map((weakness) => (
-        <div key={weakness.id} className='flex'>
-          <p>{weakness.element ?? weakness.status ?? weakness.effect}</p>
-          <p>{weakness.level}</p>
+    <article
+      lang='fr'
+      className='relative flex aspect-[302/442] w-full flex-col overflow-hidden rounded-2xl border border-parchment-line/15 bg-ink [container-type:inline-size]'
+    >
+      {habitatSrc && (
+        <div className='absolute -inset-3 blur-[2.5px]'>
+          <Image src={habitatSrc} alt='' fill sizes={IMAGE_SIZES} className='object-cover' />
         </div>
-      ))}
-    </div>
+      )}
+      <div className='absolute inset-0 bg-gradient-to-b from-ink/45 to-transparent to-35%' />
+
+      <div className='relative min-h-0 flex-1'>
+        <h2
+          className={classNames(
+            anton.className,
+            "absolute inset-x-[3.5cqw] top-[5.3cqw] text-center uppercase leading-[0.88] text-parchment-title/95",
+          )}
+          style={{ fontSize: getNameSize(monster.name) }}
+        >
+          {monster.name}
+        </h2>
+        {renderSrc && (
+          <div className='absolute -bottom-[2.6cqw] left-1/2 h-[61cqw] w-[102cqw] -translate-x-1/2 [@container(min-width:240px)]:h-[71.5cqw] [@container(min-width:240px)]:w-[119cqw]'>
+            <Image
+              src={renderSrc}
+              alt=''
+              fill
+              sizes={IMAGE_SIZES}
+              className='object-contain drop-shadow-[0_14px_14px_rgba(0,0,0,0.55)]'
+            />
+          </div>
+        )}
+      </div>
+
+      <div className='relative flex flex-col gap-[5px] border-t border-gold/35 bg-ink/85 px-2.5 pb-2.5 pt-[9px] [@container(min-width:240px)]:gap-2 [@container(min-width:240px)]:px-4 [@container(min-width:240px)]:pb-4 [@container(min-width:240px)]:pt-3.5'>
+        <p className='text-xs font-semibold leading-[15px] text-parchment-strong [@container(min-width:240px)]:text-sm [@container(min-width:240px)]:leading-[17px]'>
+          {speciesLabels[monster.species] ?? monster.species}
+        </p>
+        <div className='flex min-h-[23px] flex-wrap items-center gap-x-[5px] gap-y-1 [@container(min-width:240px)]:gap-x-2'>
+          <span className='text-[10px] font-semibold uppercase leading-3 tracking-[0.08em] text-parchment-muted'>
+            Faible à
+          </span>
+          {elements.length > 0 ? (
+            <ul className='contents'>
+              {elements.map((element) => (
+                <ElementWeaknessChip key={element} element={element} />
+              ))}
+            </ul>
+          ) : (
+            <span className='text-xs font-semibold text-parchment'>aucun élément</span>
+          )}
+        </div>
+      </div>
+    </article>
   );
 };
 
