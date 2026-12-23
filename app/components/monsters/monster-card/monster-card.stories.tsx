@@ -17,10 +17,8 @@ const meta = preview.meta({
   component: MonsterCard,
   decorators: [
     (Story, { parameters }) => (
-      <div className={`${inter.className} bg-ink p-6`}>
-        <div className={parameters.cardWidth ?? "w-[302px]"}>
-          <Story />
-        </div>
+      <div className={`${inter.className} ${parameters.cardWidth ?? "w-[302px]"}`}>
+        <Story />
       </div>
     ),
   ],
