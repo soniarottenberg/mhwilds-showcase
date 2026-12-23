@@ -13,6 +13,10 @@ export interface ResistanceProps {
   effect?: string;
 }
 
+export interface LocationProps {
+  name: string;
+}
+
 export interface MonsterProps {
   id: number;
   name: string;
@@ -21,4 +25,5 @@ export interface MonsterProps {
   description: string;
   weaknesses: WeaknessProps[];
   resistances: ResistanceProps[];
+  locations: LocationProps[];
 }

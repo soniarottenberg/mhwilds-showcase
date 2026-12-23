@@ -33,6 +33,7 @@ const Icon = elementIcons[weakness.element];
 
 - **Rendus des monstres et captures des habitats** : © CAPCOM, _Monster Hunter Wilds_.
   Récupérés sur le [Monster Hunter Wiki (Fandom)](https://monsterhunter.fandom.com/).
+  Les rendus des cinq monstres « Guardian » y sont publiés comme « Custom Render ».
   Projet de fan non commercial, sans lien avec Capcom.
 - **Icônes d'éléments** : [game-icons.net](https://game-icons.net/), licence
   [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) —
