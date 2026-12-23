@@ -9,12 +9,13 @@ import { MonsterProps } from "./props";
 
 const IMAGE_SIZES = "(min-width: 1024px) 25vw, 50vw";
 
-/** Taille du nom en % de la largeur de la carte, réduite pour que le mot le plus long tienne sur une ligne. */
+/** Taille du nom en % de la largeur de la carte, réduite pour que le mot le plus long tienne sur une ligne et que le rendu ne cache pas les noms de trois mots. */
 const getNameSize = (name: string) => {
   const longestWord = Math.max(
     ...name.split(/[\s-]/).map((word) => word.length + 0.6 * (word.match(/[mw]/gi)?.length ?? 0)),
   );
-  return `${Math.min(27.8, 188 / longestWord)}cqw`;
+  const wordCount = name.split(/\s/).length;
+  return `${Math.min(27.8, 188 / longestWord, 55.6 / wordCount)}cqw`;
 };
 
 const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
