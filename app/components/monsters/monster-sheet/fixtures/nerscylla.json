@@ -1,0 +1,374 @@
+{
+  "id": 6,
+  "name": "Nerscylla",
+  "species": "temnoceran",
+  "description": "Temnoceran utilisant ses toiles pour paralyser, empoisonner et endormir ses proies. Il les coince puis les chasse avec sa mâchoire.",
+  "baseHealth": 4400,
+  "size": { "base": 731.9625 },
+  "variants": [
+    { "id": 5, "name": "Nerscylla alpha" },
+    { "id": 6, "name": "Nerscylla en furie" },
+    { "id": 37, "name": "Nerscylla (clone)" }
+  ],
+  "locations": [{ "name": "Oilwell Basin" }, { "name": "Ruins of Wyveria" }, { "name": "Iceshard Cliffs" }],
+  "weaknesses": [
+    {
+      "element": "thunder",
+      "kind": "element",
+      "level": 1,
+      "condition": "Plus efficace une fois le manteau brisé.",
+      "id": 3443
+    },
+    { "element": "fire", "kind": "element", "level": 1, "condition": null, "id": 3481 },
+    { "status": "paralysis", "kind": "status", "level": 3, "condition": null, "id": 3482 },
+    { "status": "poison", "kind": "status", "level": 2, "condition": null, "id": 3483 },
+    { "status": "sleep", "kind": "status", "level": 1, "condition": null, "id": 3484 },
+    { "status": "blastblight", "kind": "status", "level": 2, "condition": null, "id": 3485 },
+    { "effect": "flash", "kind": "effect", "level": 1, "condition": null, "id": 3486 },
+    { "effect": "stun", "kind": "effect", "level": 1, "condition": null, "id": 3487 },
+    { "effect": "exhaust", "kind": "effect", "level": 1, "condition": null, "id": 3488 }
+  ],
+  "resistances": [
+    { "element": "water", "kind": "element", "condition": null, "id": 989 },
+    { "element": "dragon", "kind": "element", "condition": null, "id": 990 },
+    { "effect": "noise", "kind": "effect", "condition": null, "id": 991 }
+  ],
+  "parts": [
+    {
+      "id": 3331,
+      "part": "poisonous-thorn",
+      "multipliers": {
+        "slash": 0.28,
+        "blunt": 0.35,
+        "pierce": 0.65,
+        "fire": 0.25,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3332,
+      "part": "left-front-leg",
+      "multipliers": {
+        "slash": 0.35,
+        "blunt": 0.35,
+        "pierce": 0.25,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3333,
+      "part": "head",
+      "multipliers": {
+        "slash": 0.5,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.15,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 1
+      }
+    },
+    {
+      "id": 3334,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.45,
+        "blunt": 0.45,
+        "pierce": 0.35,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3335,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.28,
+        "blunt": 0.35,
+        "pierce": 0.65,
+        "fire": 0.25,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3336,
+      "part": "right-nail",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.3,
+        "pierce": 0.2,
+        "fire": 0.05,
+        "water": 0,
+        "thunder": 0.1,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3337,
+      "part": "left-hind-leg",
+      "multipliers": {
+        "slash": 0.28,
+        "blunt": 0.35,
+        "pierce": 0.2,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3338,
+      "part": "mantle",
+      "multipliers": {
+        "slash": 0.45,
+        "blunt": 0.45,
+        "pierce": 0.35,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3339,
+      "part": "right-hind-leg",
+      "multipliers": {
+        "slash": 0.28,
+        "blunt": 0.35,
+        "pierce": 0.2,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3340,
+      "part": "torso",
+      "multipliers": {
+        "slash": 0.36,
+        "blunt": 0.36,
+        "pierce": 0.4,
+        "fire": 0.25,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3341,
+      "part": "stomach",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.5,
+        "pierce": 0.45,
+        "fire": 0.15,
+        "water": 0,
+        "thunder": 0.2,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3342,
+      "part": "left-nail",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.3,
+        "pierce": 0.2,
+        "fire": 0.05,
+        "water": 0,
+        "thunder": 0.1,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3343,
+      "part": "right-front-leg",
+      "multipliers": {
+        "slash": 0.35,
+        "blunt": 0.35,
+        "pierce": 0.25,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0.05,
+        "dragon": 0,
+        "stun": 0
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "id": 6850,
+      "item": { "id": 441, "name": "Cisaille Nerscylla", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 24253, "kind": "target-reward", "rank": "high", "chance": 20, "part": null },
+        { "id": 24254, "kind": "target-reward", "rank": "high", "chance": 23, "part": null },
+        { "id": 24255, "kind": "carve", "rank": "high", "chance": 30, "part": null },
+        { "id": 24256, "kind": "carve-rotten", "rank": "high", "chance": 30, "part": null }
+      ]
+    },
+    {
+      "id": 6851,
+      "item": { "id": 471, "name": "Carapace Nerscylla", "icon": { "kind": "shell", "color": "white" } },
+      "conditions": [
+        { "id": 24257, "kind": "target-reward", "rank": "low", "chance": 20, "part": null },
+        { "id": 24258, "kind": "carve", "rank": "low", "chance": 35, "part": null },
+        { "id": 24259, "kind": "carve-rotten", "rank": "low", "chance": 40, "part": null },
+        { "id": 24260, "kind": "wound-destroyed", "rank": "low", "chance": 50, "part": null }
+      ]
+    },
+    {
+      "id": 6852,
+      "item": { "id": 472, "name": "Chélicère Nerscylla", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 24261, "kind": "target-reward", "rank": "low", "chance": 20, "part": null },
+        { "id": 24262, "kind": "carve", "rank": "low", "chance": 30, "part": null },
+        { "id": 24263, "kind": "carve-rotten", "rank": "low", "chance": 30, "part": null }
+      ]
+    },
+    {
+      "id": 6853,
+      "item": { "id": 473, "name": "Griffe Nerscylla", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 24264, "kind": "target-reward", "rank": "low", "chance": 15, "part": null },
+        { "id": 24265, "kind": "carve", "rank": "low", "chance": 20, "part": null },
+        { "id": 24266, "kind": "broken-part", "rank": "low", "chance": 100, "part": "left-nail" }
+      ]
+    },
+    {
+      "id": 6854,
+      "item": { "id": 474, "name": "Pointe Nerscylla", "icon": { "kind": "medulla", "color": "white" } },
+      "conditions": [
+        { "id": 24267, "kind": "target-reward", "rank": "low", "chance": 8, "part": null },
+        { "id": 24268, "kind": "wound-destroyed", "rank": "low", "chance": 12, "part": null },
+        { "id": 24269, "kind": "carve", "rank": "low", "chance": 15, "part": null },
+        { "id": 24270, "kind": "broken-part", "rank": "low", "chance": 100, "part": "hide" }
+      ]
+    },
+    {
+      "id": 6855,
+      "item": { "id": 475, "name": "Certificat Nerscylla", "icon": { "kind": "certificate", "color": "white" } },
+      "conditions": [{ "id": 24271, "kind": "target-reward", "rank": "low", "chance": 8, "part": null }]
+    },
+    {
+      "id": 6856,
+      "item": { "id": 476, "name": "Cuirasse Nerscylla", "icon": { "kind": "shell", "color": "white" } },
+      "conditions": [
+        { "id": 24272, "kind": "target-reward", "rank": "high", "chance": 20, "part": null },
+        { "id": 24273, "kind": "target-reward", "rank": "high", "chance": 23, "part": null },
+        { "id": 24274, "kind": "carve", "rank": "high", "chance": 35, "part": null },
+        { "id": 24275, "kind": "carve-rotten", "rank": "high", "chance": 40, "part": null },
+        { "id": 24276, "kind": "wound-destroyed", "rank": "high", "chance": 63, "part": null }
+      ]
+    },
+    {
+      "id": 6857,
+      "item": { "id": 477, "name": "Griffe Nerscylla +", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 24277, "kind": "target-reward", "rank": "high", "chance": 15, "part": null },
+        { "id": 24278, "kind": "target-reward", "rank": "high", "chance": 18, "part": null },
+        { "id": 24279, "kind": "carve", "rank": "high", "chance": 20, "part": null },
+        { "id": 24280, "kind": "target-reward", "rank": "high", "chance": 41, "part": null },
+        { "id": 24281, "kind": "broken-part", "rank": "high", "chance": 100, "part": "left-nail" }
+      ]
+    },
+    {
+      "id": 6858,
+      "item": { "id": 478, "name": "Pointe Nerscylla +", "icon": { "kind": "medulla", "color": "white" } },
+      "conditions": [
+        { "id": 24282, "kind": "target-reward", "rank": "high", "chance": 8, "part": null },
+        { "id": 24283, "kind": "target-reward", "rank": "high", "chance": 11, "part": null },
+        { "id": 24284, "kind": "carve", "rank": "high", "chance": 15, "part": null },
+        { "id": 24285, "kind": "wound-destroyed", "rank": "high", "chance": 25, "part": null },
+        { "id": 24286, "kind": "target-reward", "rank": "high", "chance": 33, "part": null },
+        { "id": 24287, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24288, "kind": "target-reward", "rank": "high", "chance": 100, "part": null }
+      ]
+    },
+    {
+      "id": 6859,
+      "item": { "id": 479, "name": "Certificat Nerscylla S", "icon": { "kind": "certificate", "color": "white" } },
+      "conditions": [{ "id": 24289, "kind": "target-reward", "rank": "high", "chance": 8, "part": null }]
+    },
+    {
+      "id": 6860,
+      "item": { "id": 486, "name": "Peau élastique", "icon": { "kind": "hide", "color": "blue" } },
+      "conditions": [
+        { "id": 24290, "kind": "target-reward", "rank": "low", "chance": 8, "part": null },
+        { "id": 24291, "kind": "wound-destroyed", "rank": "low", "chance": 38, "part": null },
+        { "id": 24292, "kind": "broken-part", "rank": "low", "chance": 100, "part": "hide" }
+      ]
+    },
+    {
+      "id": 6861,
+      "item": { "id": 487, "name": "Peau élastique +", "icon": { "kind": "hide", "color": "blue" } },
+      "conditions": [
+        { "id": 24293, "kind": "target-reward", "rank": "high", "chance": 8, "part": null },
+        { "id": 24294, "kind": "wound-destroyed", "rank": "high", "chance": 12, "part": null },
+        { "id": 24295, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" }
+      ]
+    },
+    {
+      "id": 6862,
+      "item": { "id": 554, "name": "Poche somnifère", "icon": { "kind": "powder", "color": "sky" } },
+      "conditions": [
+        { "id": 24296, "kind": "target-reward", "rank": "low", "chance": 21, "part": null },
+        { "id": 24297, "kind": "carve-rotten", "rank": "low", "chance": 30, "part": null }
+      ]
+    },
+    {
+      "id": 6863,
+      "item": { "id": 555, "name": "Poche de coma", "icon": { "kind": "powder", "color": "sky" } },
+      "conditions": [
+        { "id": 24298, "kind": "target-reward", "rank": "high", "chance": 21, "part": null },
+        { "id": 24299, "kind": "target-reward", "rank": "high", "chance": 25, "part": null },
+        { "id": 24300, "kind": "target-reward", "rank": "high", "chance": 26, "part": null },
+        { "id": 24301, "kind": "carve-rotten", "rank": "high", "chance": 30, "part": null }
+      ]
+    },
+    {
+      "id": 6864,
+      "item": { "id": 639, "name": "Sanguine wyvérienne (P)", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 24302, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 65, "part": null }]
+    },
+    {
+      "id": 6865,
+      "item": { "id": 640, "name": "Sanguine wyvérienne", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 24303, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 35, "part": null }]
+    }
+  ]
+}
