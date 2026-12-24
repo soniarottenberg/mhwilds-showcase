@@ -32,6 +32,9 @@ export const TwoElementWeaknesses = meta.story({ args: { monster: nerscylla } })
 
 export const Mobile = meta.story({ args: { monster: reyDau }, parameters: { cardWidth: "w-[167px]" } });
 
+/** Carte cliquable : bordure et halo dorés au survol, anneau au focus clavier. */
+export const Clickable = meta.story({ args: { monster: reyDau, href: "#rey-dau" } });
+
 export const WithoutRender = meta.story({ args: { monster: monsterWithoutRender } });
 
 export const Bestiary = meta.story({

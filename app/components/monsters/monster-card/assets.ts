@@ -1,3 +1,4 @@
+import { getMonsterSlug } from "../slug";
 import { MonsterProps } from "./props";
 
 /** Monstres qui ont un rendu dans public/images/monsters/renders. */
@@ -45,14 +46,12 @@ const featuredHabitats: Record<string, string> = {
   rathalos: "scarlet-forest",
 };
 
-const toKebabCase = (name: string) => name.toLowerCase().replace(/\s+/g, "-");
-
 export const getRenderSrc = ({ name }: MonsterProps) => {
-  const slug = toKebabCase(name);
+  const slug = getMonsterSlug(name);
   return monstersWithRender.has(slug) ? `/images/monsters/renders/${slug}.webp` : null;
 };
 
 export const getHabitatSrc = ({ name, locations }: MonsterProps) => {
-  const habitat = featuredHabitats[toKebabCase(name)] ?? (locations[0] && toKebabCase(locations[0].name));
+  const habitat = featuredHabitats[getMonsterSlug(name)] ?? (locations[0] && getMonsterSlug(locations[0].name));
   return habitat ? `/images/habitats/${habitat}.webp` : null;
 };
