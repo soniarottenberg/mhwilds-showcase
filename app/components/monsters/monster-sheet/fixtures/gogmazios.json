@@ -1,0 +1,407 @@
+{
+  "id": 34,
+  "name": "Gogmazios",
+  "species": "elder-dragon",
+  "description": "Un mystérieux dragon ancien entièrement recouvert d'un liquide visqueux noir qui hibernait dans une étendue située sous Azuz.",
+  "baseHealth": 10000,
+  "size": { "base": 4861.25 },
+  "variants": [{ "id": 39, "name": "Gogmazios alpha" }],
+  "locations": [{ "name": "Oilwell Basin" }],
+  "weaknesses": [
+    { "status": "blastblight", "kind": "status", "level": 2, "condition": null, "id": 3570 },
+    { "effect": "stun", "kind": "effect", "level": 1, "condition": null, "id": 3571 }
+  ],
+  "resistances": [
+    { "element": "water", "kind": "element", "condition": null, "id": 1012 },
+    { "element": "ice", "kind": "element", "condition": null, "id": 1013 },
+    { "status": "paralysis", "kind": "status", "condition": null, "id": 1014 },
+    { "status": "poison", "kind": "status", "condition": null, "id": 1015 },
+    { "status": "sleep", "kind": "status", "condition": null, "id": 1016 },
+    { "effect": "noise", "kind": "effect", "condition": null, "id": 1017 },
+    { "effect": "flash", "kind": "effect", "condition": null, "id": 1018 },
+    { "effect": "exhaust", "kind": "effect", "condition": null, "id": 1019 }
+  ],
+  "parts": [
+    {
+      "id": 3455,
+      "part": "chest",
+      "multipliers": {
+        "slash": 0.25,
+        "blunt": 0.25,
+        "pierce": 0.05,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3456,
+      "part": "left-wing-legs",
+      "multipliers": {
+        "slash": 0.4,
+        "blunt": 0.4,
+        "pierce": 0.32,
+        "fire": 0.15,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3457,
+      "part": "left-front-leg",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.2,
+        "pierce": 0.05,
+        "fire": 0,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3458,
+      "part": "head",
+      "multipliers": {
+        "slash": 0.4,
+        "blunt": 0.4,
+        "pierce": 0.32,
+        "fire": 0.15,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 1
+      }
+    },
+    {
+      "id": 3459,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3460,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3461,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3462,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3463,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3464,
+      "part": "hide",
+      "multipliers": {
+        "slash": 0.65,
+        "blunt": 0.65,
+        "pierce": 0.5,
+        "fire": 0.2,
+        "water": 0,
+        "thunder": 0.05,
+        "ice": 0,
+        "dragon": 0.55,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3465,
+      "part": "back",
+      "multipliers": {
+        "slash": 0.38,
+        "blunt": 0.38,
+        "pierce": 0.3,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3466,
+      "part": "left-hind-leg",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.2,
+        "pierce": 0.05,
+        "fire": 0,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3467,
+      "part": "right-hind-leg",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.2,
+        "pierce": 0.05,
+        "fire": 0,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3468,
+      "part": "right-wing-legs",
+      "multipliers": {
+        "slash": 0.4,
+        "blunt": 0.4,
+        "pierce": 0.32,
+        "fire": 0.15,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3469,
+      "part": "stomach",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.2,
+        "pierce": 0.05,
+        "fire": 0,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3470,
+      "part": "tail-tip",
+      "multipliers": {
+        "slash": 0.25,
+        "blunt": 0.25,
+        "pierce": 0.05,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3471,
+      "part": "right-front-leg",
+      "multipliers": {
+        "slash": 0.2,
+        "blunt": 0.2,
+        "pierce": 0.05,
+        "fire": 0,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3472,
+      "part": "tail",
+      "multipliers": {
+        "slash": 0.25,
+        "blunt": 0.25,
+        "pierce": 0.05,
+        "fire": 0.1,
+        "water": 0,
+        "thunder": 0,
+        "ice": 0,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "id": 7040,
+      "item": { "id": 641, "name": "Sanguine wyvérienne (G)", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 24826, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 85, "part": null }]
+    },
+    {
+      "id": 7041,
+      "item": { "id": 642, "name": "Bloc de sanguine wyvérienne", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 24827, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 15, "part": null }]
+    },
+    {
+      "id": 7042,
+      "item": { "id": 763, "name": "Certificat Gogmazios S", "icon": { "kind": "certificate", "color": "blue" } },
+      "conditions": [{ "id": 24828, "kind": "target-reward", "rank": "high", "chance": 8, "part": null }]
+    },
+    {
+      "id": 7043,
+      "item": { "id": 764, "name": "Rempart Gogmazios", "icon": { "kind": "scale", "color": "blue" } },
+      "conditions": [
+        { "id": 24829, "kind": "target-reward", "rank": "high", "chance": 23, "part": null },
+        { "id": 24830, "kind": "carve", "rank": "high", "chance": 24, "part": null },
+        { "id": 24831, "kind": "wound-destroyed", "rank": "high", "chance": 40, "part": null },
+        { "id": 24832, "kind": "carve-rotten", "rank": "high", "chance": 50, "part": null },
+        { "id": 24833, "kind": "carve-rotten-severed", "rank": "high", "chance": 60, "part": null }
+      ]
+    },
+    {
+      "id": 7044,
+      "item": { "id": 765, "name": "Fortin Gogmazios", "icon": { "kind": "shell", "color": "blue" } },
+      "conditions": [
+        { "id": 24834, "kind": "target-reward", "rank": "high", "chance": 10, "part": null },
+        { "id": 24835, "kind": "carve", "rank": "high", "chance": 12, "part": null },
+        { "id": 24836, "kind": "broken-part", "rank": "high", "chance": 100, "part": "head" }
+      ]
+    },
+    {
+      "id": 7045,
+      "item": { "id": 766, "name": "Fléau Gogmazios", "icon": { "kind": "claw", "color": "blue" } },
+      "conditions": [
+        { "id": 24837, "kind": "target-reward", "rank": "high", "chance": 6, "part": null },
+        { "id": 24838, "kind": "carve", "rank": "high", "chance": 8, "part": null },
+        { "id": 24839, "kind": "broken-part", "rank": "high", "chance": 100, "part": "chest" },
+        { "id": 24840, "kind": "broken-part", "rank": "high", "chance": 100, "part": "back" }
+      ]
+    },
+    {
+      "id": 7046,
+      "item": { "id": 767, "name": "Griffes Gogmazios", "icon": { "kind": "claw", "color": "blue" } },
+      "conditions": [
+        { "id": 24841, "kind": "target-reward", "rank": "high", "chance": 6, "part": null },
+        { "id": 24842, "kind": "carve", "rank": "high", "chance": 8, "part": null },
+        { "id": 24843, "kind": "broken-part", "rank": "high", "chance": 100, "part": "left-wing-legs" },
+        { "id": 24844, "kind": "broken-part", "rank": "high", "chance": 100, "part": "right-wing-legs" }
+      ]
+    },
+    {
+      "id": 7047,
+      "item": { "id": 768, "name": "Membrane Gogmazios", "icon": { "kind": "wing", "color": "blue" } },
+      "conditions": [
+        { "id": 24845, "kind": "carve", "rank": "high", "chance": 21, "part": null },
+        { "id": 24846, "kind": "target-reward", "rank": "high", "chance": 21, "part": null },
+        { "id": 24847, "kind": "carve-rotten", "rank": "high", "chance": 35, "part": null },
+        { "id": 24848, "kind": "wound-destroyed", "rank": "high", "chance": 40, "part": null }
+      ]
+    },
+    {
+      "id": 7048,
+      "item": { "id": 769, "name": "Piqueue Gogmazios", "icon": { "kind": "tail", "color": "blue" } },
+      "conditions": [
+        { "id": 24849, "kind": "carve", "rank": "high", "chance": 10, "part": null },
+        { "id": 24850, "kind": "target-reward", "rank": "high", "chance": 10, "part": null },
+        { "id": 24851, "kind": "carve-rotten-severed", "rank": "high", "chance": 40, "part": null },
+        { "id": 24852, "kind": "carve-severed", "rank": "high", "chance": 98, "part": null }
+      ]
+    },
+    {
+      "id": 7049,
+      "item": { "id": 770, "name": "Gemme-dragon ravagée", "icon": { "kind": "gem", "color": "red" } },
+      "conditions": [
+        { "id": 24853, "kind": "target-reward", "rank": "high", "chance": 1, "part": null },
+        { "id": 24854, "kind": "carve", "rank": "high", "chance": 2, "part": null },
+        { "id": 24855, "kind": "carve-severed", "rank": "high", "chance": 2, "part": null }
+      ]
+    },
+    {
+      "id": 7050,
+      "item": { "id": 771, "name": "Huile de dragon épaisse", "icon": { "kind": "extract", "color": "blue" } },
+      "conditions": [
+        { "id": 24856, "kind": "carve", "rank": "high", "chance": 15, "part": null },
+        { "id": 24857, "kind": "carve-rotten", "rank": "high", "chance": 15, "part": null },
+        { "id": 24858, "kind": "target-reward", "rank": "high", "chance": 15, "part": null },
+        { "id": 24859, "kind": "wound-destroyed", "rank": "high", "chance": 20, "part": null },
+        { "id": 24860, "kind": "broken-part", "rank": "high", "chance": 100, "part": "back" },
+        { "id": 24861, "kind": "broken-part", "rank": "high", "chance": 100, "part": "tail-tip" }
+      ]
+    },
+    {
+      "id": 7051,
+      "item": { "id": 772, "name": "Armement transformé", "icon": { "kind": "mystery-artian", "color": "blue" } },
+      "conditions": [
+        { "id": 24862, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24863, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24864, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24865, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24866, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24867, "kind": "broken-part", "rank": "high", "chance": 100, "part": "hide" },
+        { "id": 24868, "kind": "broken-fragment", "rank": "high", "chance": 100, "part": null }
+      ]
+    }
+  ]
+}

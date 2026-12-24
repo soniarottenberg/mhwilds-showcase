@@ -46,12 +46,12 @@ const featuredHabitats: Record<string, string> = {
   rathalos: "scarlet-forest",
 };
 
-export const getRenderSrc = ({ name }: MonsterProps) => {
+export const getRenderSrc = ({ name }: Pick<MonsterProps, "name">) => {
   const slug = getMonsterSlug(name);
   return monstersWithRender.has(slug) ? `/images/monsters/renders/${slug}.webp` : null;
 };
 
-export const getHabitatSrc = ({ name, locations }: MonsterProps) => {
+export const getHabitatSrc = ({ name, locations }: Pick<MonsterProps, "name" | "locations">) => {
   const habitat = featuredHabitats[getMonsterSlug(name)] ?? (locations[0] && getMonsterSlug(locations[0].name));
   return habitat ? `/images/habitats/${habitat}.webp` : null;
 };

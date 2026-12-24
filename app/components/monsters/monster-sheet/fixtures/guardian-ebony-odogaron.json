@@ -1,0 +1,391 @@
+{
+  "id": 28,
+  "name": "Guardian Ebony Odogaron",
+  "species": "construct",
+  "description": "Espèce artificielle créée par une ancienne civilisation dotée du pouvoir d'un Odogaron désastre. Attention aux griffes antérieures.",
+  "baseHealth": 5000,
+  "size": { "base": 1388.7515 },
+  "variants": [{ "id": 31, "name": "Odogaron désastre Gardien alpha" }],
+  "locations": [{ "name": "Ruins of Wyveria" }],
+  "weaknesses": [
+    { "element": "water", "kind": "element", "level": 1, "condition": null, "id": 3676 },
+    { "status": "paralysis", "kind": "status", "level": 3, "condition": null, "id": 3677 },
+    { "status": "poison", "kind": "status", "level": 2, "condition": null, "id": 3678 },
+    { "status": "sleep", "kind": "status", "level": 2, "condition": null, "id": 3679 },
+    { "status": "blastblight", "kind": "status", "level": 2, "condition": null, "id": 3680 },
+    { "effect": "flash", "kind": "effect", "level": 1, "condition": null, "id": 3681 },
+    { "effect": "stun", "kind": "effect", "level": 1, "condition": null, "id": 3682 }
+  ],
+  "resistances": [
+    { "effect": "noise", "kind": "effect", "condition": null, "id": 1053 },
+    { "effect": "exhaust", "kind": "effect", "condition": null, "id": 1054 }
+  ],
+  "parts": [
+    {
+      "id": 3632,
+      "part": "neck",
+      "multipliers": {
+        "slash": 0.25,
+        "blunt": 0.35,
+        "pierce": 0.3,
+        "fire": 0.15,
+        "water": 0.25,
+        "thunder": 0.15,
+        "ice": 0.15,
+        "dragon": 0.05,
+        "stun": 1
+      }
+    },
+    {
+      "id": 3633,
+      "part": "left-front-leg",
+      "multipliers": {
+        "slash": 0.35,
+        "blunt": 0.4,
+        "pierce": 0.3,
+        "fire": 0.2,
+        "water": 0.35,
+        "thunder": 0.2,
+        "ice": 0.2,
+        "dragon": 0.3,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3634,
+      "part": "head",
+      "multipliers": {
+        "slash": 0.45,
+        "blunt": 0.45,
+        "pierce": 0.45,
+        "fire": 0.25,
+        "water": 0.4,
+        "thunder": 0.25,
+        "ice": 0.25,
+        "dragon": 0.05,
+        "stun": 1
+      }
+    },
+    {
+      "id": 3635,
+      "part": "back",
+      "multipliers": {
+        "slash": 0.3,
+        "blunt": 0.25,
+        "pierce": 0.2,
+        "fire": 0.1,
+        "water": 0.2,
+        "thunder": 0.1,
+        "ice": 0.1,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3636,
+      "part": "left-hind-leg",
+      "multipliers": {
+        "slash": 0.3,
+        "blunt": 0.35,
+        "pierce": 0.3,
+        "fire": 0.2,
+        "water": 0.35,
+        "thunder": 0.2,
+        "ice": 0.2,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3637,
+      "part": "right-hind-leg",
+      "multipliers": {
+        "slash": 0.3,
+        "blunt": 0.35,
+        "pierce": 0.3,
+        "fire": 0.2,
+        "water": 0.35,
+        "thunder": 0.2,
+        "ice": 0.2,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3638,
+      "part": "torso",
+      "multipliers": {
+        "slash": 0.3,
+        "blunt": 0.25,
+        "pierce": 0.2,
+        "fire": 0.1,
+        "water": 0.2,
+        "thunder": 0.1,
+        "ice": 0.1,
+        "dragon": 0.05,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3639,
+      "part": "tail-tip",
+      "multipliers": {
+        "slash": 0.45,
+        "blunt": 0.3,
+        "pierce": 0.4,
+        "fire": 0.15,
+        "water": 0.25,
+        "thunder": 0.15,
+        "ice": 0.15,
+        "dragon": 0.3,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3640,
+      "part": "right-front-leg",
+      "multipliers": {
+        "slash": 0.35,
+        "blunt": 0.4,
+        "pierce": 0.3,
+        "fire": 0.2,
+        "water": 0.35,
+        "thunder": 0.2,
+        "ice": 0.2,
+        "dragon": 0.3,
+        "stun": 0
+      }
+    },
+    {
+      "id": 3641,
+      "part": "tail",
+      "multipliers": {
+        "slash": 0.3,
+        "blunt": 0.25,
+        "pierce": 0.2,
+        "fire": 0.2,
+        "water": 0.35,
+        "thunder": 0.2,
+        "ice": 0.2,
+        "dragon": 0.3,
+        "stun": 0
+      }
+    }
+  ],
+  "rewards": [
+    {
+      "id": 7310,
+      "item": { "id": 390, "name": "Écaille désastre Gardien", "icon": { "kind": "scale", "color": "white" } },
+      "conditions": [
+        { "id": 25745, "kind": "target-reward", "rank": "low", "chance": 20, "part": null },
+        { "id": 25746, "kind": "carve", "rank": "low", "chance": 30, "part": null },
+        { "id": 25747, "kind": "carve-rotten", "rank": "low", "chance": 40, "part": null },
+        { "id": 25748, "kind": "wound-destroyed", "rank": "low", "chance": 45, "part": null },
+        { "id": 25749, "kind": "carve-rotten-severed", "rank": "low", "chance": 60, "part": null }
+      ]
+    },
+    {
+      "id": 7311,
+      "item": { "id": 391, "name": "Tendon désastre Gardien", "icon": { "kind": "medulla", "color": "white" } },
+      "conditions": [
+        { "id": 25750, "kind": "target-reward", "rank": "low", "chance": 20, "part": null },
+        { "id": 25751, "kind": "carve", "rank": "low", "chance": 23, "part": null },
+        { "id": 25752, "kind": "carve-rotten", "rank": "low", "chance": 30, "part": null },
+        { "id": 25753, "kind": "wound-destroyed", "rank": "low", "chance": 35, "part": null },
+        { "id": 25754, "kind": "broken-part", "rank": "low", "chance": 100, "part": "tail-tip" }
+      ]
+    },
+    {
+      "id": 7312,
+      "item": { "id": 392, "name": "Griffe désastre Gardien", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 25755, "kind": "target-reward", "rank": "low", "chance": 15, "part": null },
+        { "id": 25756, "kind": "carve", "rank": "low", "chance": 18, "part": null },
+        { "id": 25757, "kind": "broken-part", "rank": "low", "chance": 100, "part": "right-front-leg" },
+        { "id": 25758, "kind": "broken-part", "rank": "low", "chance": 100, "part": "right-hind-leg" }
+      ]
+    },
+    {
+      "id": 7313,
+      "item": { "id": 393, "name": "Croc désastre Gardien", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 25759, "kind": "target-reward", "rank": "low", "chance": 8, "part": null },
+        { "id": 25760, "kind": "carve", "rank": "low", "chance": 13, "part": null },
+        { "id": 25761, "kind": "broken-part", "rank": "low", "chance": 100, "part": "head" }
+      ]
+    },
+    {
+      "id": 7314,
+      "item": { "id": 394, "name": "Queue désastre Gardien", "icon": { "kind": "tail", "color": "white" } },
+      "conditions": [
+        { "id": 25762, "kind": "target-reward", "rank": "low", "chance": 8, "part": null },
+        { "id": 25763, "kind": "target-reward", "rank": "high", "chance": 8, "part": null },
+        { "id": 25764, "kind": "target-reward", "rank": "high", "chance": 10, "part": null },
+        { "id": 25765, "kind": "carve", "rank": "low", "chance": 11, "part": null },
+        { "id": 25766, "kind": "carve", "rank": "high", "chance": 11, "part": null },
+        { "id": 25767, "kind": "carve-rotten-severed", "rank": "low", "chance": 40, "part": null },
+        { "id": 25768, "kind": "carve-rotten-severed", "rank": "high", "chance": 40, "part": null },
+        { "id": 25769, "kind": "carve-severed", "rank": "low", "chance": 93, "part": null },
+        { "id": 25770, "kind": "carve-severed", "rank": "high", "chance": 93, "part": null }
+      ]
+    },
+    {
+      "id": 7315,
+      "item": { "id": 395, "name": "Plaque désastre Gardien", "icon": { "kind": "plate", "color": "white" } },
+      "conditions": [
+        { "id": 25771, "kind": "target-reward", "rank": "low", "chance": 3, "part": null },
+        { "id": 25772, "kind": "carve", "rank": "low", "chance": 5, "part": null },
+        { "id": 25773, "kind": "carve-severed", "rank": "low", "chance": 7, "part": null },
+        { "id": 25774, "kind": "target-reward", "rank": "high", "chance": 7, "part": null },
+        { "id": 25775, "kind": "target-reward", "rank": "high", "chance": 7, "part": null },
+        { "id": 25776, "kind": "target-reward", "rank": "high", "chance": 21, "part": null }
+      ]
+    },
+    {
+      "id": 7316,
+      "item": { "id": 396, "name": "Certificat désastre Gardien", "icon": { "kind": "certificate", "color": "white" } },
+      "conditions": [{ "id": 25777, "kind": "target-reward", "rank": "low", "chance": 8, "part": null }]
+    },
+    {
+      "id": 7317,
+      "item": { "id": 397, "name": "Écaille désastre Gardien +", "icon": { "kind": "scale", "color": "white" } },
+      "conditions": [
+        { "id": 25778, "kind": "target-reward", "rank": "high", "chance": 18, "part": null },
+        { "id": 25779, "kind": "target-reward", "rank": "high", "chance": 20, "part": null },
+        { "id": 25780, "kind": "carve", "rank": "high", "chance": 30, "part": null },
+        { "id": 25781, "kind": "carve-rotten", "rank": "high", "chance": 40, "part": null },
+        { "id": 25782, "kind": "wound-destroyed", "rank": "high", "chance": 45, "part": null },
+        { "id": 25783, "kind": "carve-rotten-severed", "rank": "high", "chance": 60, "part": null }
+      ]
+    },
+    {
+      "id": 7318,
+      "item": { "id": 398, "name": "Tendon désastre Gardien +", "icon": { "kind": "medulla", "color": "white" } },
+      "conditions": [
+        { "id": 25784, "kind": "target-reward", "rank": "high", "chance": 18, "part": null },
+        { "id": 25785, "kind": "target-reward", "rank": "high", "chance": 20, "part": null },
+        { "id": 25786, "kind": "carve", "rank": "high", "chance": 23, "part": null },
+        { "id": 25787, "kind": "carve-rotten", "rank": "high", "chance": 30, "part": null },
+        { "id": 25788, "kind": "wound-destroyed", "rank": "high", "chance": 35, "part": null },
+        { "id": 25789, "kind": "broken-part", "rank": "high", "chance": 100, "part": "tail-tip" }
+      ]
+    },
+    {
+      "id": 7319,
+      "item": { "id": 399, "name": "Griffe désastre Gardien +", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 25790, "kind": "target-reward", "rank": "high", "chance": 14, "part": null },
+        { "id": 25791, "kind": "target-reward", "rank": "high", "chance": 15, "part": null },
+        { "id": 25792, "kind": "carve", "rank": "high", "chance": 18, "part": null },
+        { "id": 25793, "kind": "target-reward", "rank": "high", "chance": 27, "part": null },
+        { "id": 25794, "kind": "broken-part", "rank": "high", "chance": 100, "part": "right-front-leg" },
+        { "id": 25795, "kind": "broken-part", "rank": "high", "chance": 100, "part": "right-hind-leg" }
+      ]
+    },
+    {
+      "id": 7320,
+      "item": { "id": 400, "name": "Croc désastre Gardien +", "icon": { "kind": "claw", "color": "white" } },
+      "conditions": [
+        { "id": 25796, "kind": "target-reward", "rank": "high", "chance": 8, "part": null },
+        { "id": 25797, "kind": "target-reward", "rank": "high", "chance": 10, "part": null },
+        { "id": 25798, "kind": "carve", "rank": "high", "chance": 13, "part": null },
+        { "id": 25799, "kind": "target-reward", "rank": "high", "chance": 24, "part": null },
+        { "id": 25800, "kind": "broken-part", "rank": "high", "chance": 100, "part": "head" }
+      ]
+    },
+    {
+      "id": 7321,
+      "item": { "id": 401, "name": "Gemme désastre Gardien", "icon": { "kind": "gem", "color": "white" } },
+      "conditions": [
+        { "id": 25801, "kind": "target-reward", "rank": "high", "chance": 3, "part": null },
+        { "id": 25802, "kind": "target-reward", "rank": "high", "chance": 3, "part": null },
+        { "id": 25803, "kind": "carve", "rank": "high", "chance": 5, "part": null },
+        { "id": 25804, "kind": "carve-severed", "rank": "high", "chance": 7, "part": null },
+        { "id": 25805, "kind": "target-reward", "rank": "high", "chance": 7, "part": null },
+        { "id": 25806, "kind": "target-reward", "rank": "high", "chance": 100, "part": null }
+      ]
+    },
+    {
+      "id": 7322,
+      "item": {
+        "id": 402,
+        "name": "Certificat désastre Gardien S",
+        "icon": { "kind": "certificate", "color": "white" }
+      },
+      "conditions": [{ "id": 25807, "kind": "target-reward", "rank": "high", "chance": 8, "part": null }]
+    },
+    {
+      "id": 7323,
+      "item": { "id": 403, "name": "Extrait d'arginine", "icon": { "kind": "extract", "color": "white" } },
+      "conditions": [
+        { "id": 25808, "kind": "target-reward", "rank": "high", "chance": 15, "part": null },
+        { "id": 25809, "kind": "target-reward", "rank": "high", "chance": 16, "part": null },
+        { "id": 25810, "kind": "target-reward", "rank": "low", "chance": 18, "part": null },
+        { "id": 25811, "kind": "target-reward", "rank": "high", "chance": 21, "part": null }
+      ]
+    },
+    {
+      "id": 7324,
+      "item": { "id": 417, "name": "Écaille Gardien", "icon": { "kind": "scale", "color": "white" } },
+      "conditions": [{ "id": 25812, "kind": "wound-destroyed", "rank": "low", "chance": 12, "part": null }]
+    },
+    {
+      "id": 7325,
+      "item": { "id": 418, "name": "Écaille Gardien +", "icon": { "kind": "scale", "color": "white" } },
+      "conditions": [{ "id": 25813, "kind": "wound-destroyed", "rank": "high", "chance": 12, "part": null }]
+    },
+    {
+      "id": 7326,
+      "item": { "id": 538, "name": "Os Gardien solide", "icon": { "kind": "bone", "color": "sky" } },
+      "conditions": [{ "id": 25814, "kind": "carve-rotten", "rank": "low", "chance": 30, "part": null }]
+    },
+    {
+      "id": 7327,
+      "item": { "id": 540, "name": "Cristal écrasé", "icon": { "kind": "ore", "color": "white" } },
+      "conditions": [{ "id": 25815, "kind": "carve-crystallized", "rank": "low", "chance": 75, "part": null }]
+    },
+    {
+      "id": 7328,
+      "item": { "id": 541, "name": "Cristal nébuleux", "icon": { "kind": "ore", "color": "white" } },
+      "conditions": [
+        { "id": 25816, "kind": "carve-crystallized", "rank": "low", "chance": 25, "part": null },
+        { "id": 25817, "kind": "carve-crystallized", "rank": "high", "chance": 83, "part": null }
+      ]
+    },
+    {
+      "id": 7329,
+      "item": { "id": 542, "name": "Cristal coruscant", "icon": { "kind": "ore", "color": "white" } },
+      "conditions": [{ "id": 25818, "kind": "carve-crystallized", "rank": "high", "chance": 17, "part": null }]
+    },
+    {
+      "id": 7330,
+      "item": { "id": 556, "name": "Sang Gardien", "icon": { "kind": "extract", "color": "white" } },
+      "conditions": [{ "id": 25819, "kind": "wound-destroyed", "rank": "low", "chance": 8, "part": null }]
+    },
+    {
+      "id": 7331,
+      "item": { "id": 557, "name": "Sang Gardien +", "icon": { "kind": "extract", "color": "white" } },
+      "conditions": [{ "id": 25820, "kind": "wound-destroyed", "rank": "high", "chance": 8, "part": null }]
+    },
+    {
+      "id": 7332,
+      "item": { "id": 602, "name": "Os acéros", "icon": { "kind": "bone", "color": "pink" } },
+      "conditions": [{ "id": 25821, "kind": "carve-rotten", "rank": "high", "chance": 30, "part": null }]
+    },
+    {
+      "id": 7333,
+      "item": { "id": 639, "name": "Sanguine wyvérienne (P)", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 25822, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 45, "part": null }]
+    },
+    {
+      "id": 7334,
+      "item": { "id": 640, "name": "Sanguine wyvérienne", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 25823, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 35, "part": null }]
+    },
+    {
+      "id": 7335,
+      "item": { "id": 641, "name": "Sanguine wyvérienne (G)", "icon": { "kind": "ore", "color": "red" } },
+      "conditions": [{ "id": 25824, "kind": "tempered-wound-destroyed", "rank": "high", "chance": 20, "part": null }]
+    }
+  ]
+}

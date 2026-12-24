@@ -9,6 +9,7 @@ import { appearanceOrder, sortByAppearance } from "../appearance-order";
 import MonsterCard from "../monster-card";
 import MonsterCardSkeleton from "../monster-card/skeleton";
 import { MonsterProps } from "../monster-card/props";
+import { getMonsterSlug } from "../slug";
 import BestiaryHeader from "./bestiary-header";
 import ElementFilter from "./element-filter";
 import { type BestiaryFilters, emptyFilters, filterMonsters, type Habitat } from "./filters";
@@ -103,7 +104,7 @@ const Bestiary = ({
               ))
             : results.map((monster) => (
                 <li key={monster.id}>
-                  <MonsterCard monster={monster} />
+                  <MonsterCard monster={monster} href={`/monsters/${getMonsterSlug(monster.name)}`} />
                 </li>
               ))}
         </ul>

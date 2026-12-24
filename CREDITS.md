@@ -10,7 +10,8 @@ public/
 │   └── habitats/         # captures des 5 habitats, utilisées floutées en fond (WebP)
 
 app/components/icons/
-└── elements/             # pictos des éléments en composants React (fill="currentColor")
+├── elements/             # pictos des éléments en composants React (fill="currentColor")
+└── loot/                 # icônes des objets du butin (forme + couleur)
 ```
 
 Les fichiers sont nommés en kebab-case à partir du nom **anglais** renvoyé par l'API
@@ -39,3 +40,4 @@ const Icon = elementIcons[weakness.element];
   [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) —
   icônes `fire`, `water-drop`, `power-lightning`, `snowflake-1` et `spiked-dragon-head`
   (auteur de chaque icône indiqué sur sa page game-icons.net).
+- **Icônes de butin** : dessins originaux du projet, tirés de la maquette Figma.
