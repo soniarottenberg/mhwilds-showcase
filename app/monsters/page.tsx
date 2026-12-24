@@ -1,20 +1,11 @@
-"use client";
-import MonsterList from "@/components/monsters/monster-list";
-import MonsterSearch from "@/components/monsters/monster-search";
-import MonsterDisplaySwitch from "@/components/monsters/monster-display-switch";
-import { useMonsterDisplayStore } from "@/store/monster-display-store";
-import MonsterTable from "@/components/monsters/monster-table";
+import { Suspense } from "react";
+import Bestiary from "@/components/monsters/bestiary";
+import BestiaryPage from "./bestiary-page";
 
-const MonstersPage = () => {
-  const { display } = useMonsterDisplayStore();
+export default function MonstersPage() {
   return (
-    <div className='flex flex-col gap-2'>
-      <h1 className='font-semibold'>Monster Hunter Wilds Monsters</h1>
-      <MonsterDisplaySwitch />
-      <MonsterSearch />
-      {display === "card" ? <MonsterList /> : <MonsterTable />}
-    </div>
+    <Suspense fallback={<Bestiary status='loading' />}>
+      <BestiaryPage />
+    </Suspense>
   );
-};
-
-export default MonstersPage;
+}

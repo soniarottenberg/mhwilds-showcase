@@ -6,7 +6,14 @@ import Search from ".";
 const meta = preview.meta({
   title: "UI/Search",
   component: Search,
-  args: { searchTerm: "Search monsters...", value: "", onSearch: fn() },
+  args: { label: "Rechercher un monstre", placeholder: "Traquer un monstre…", value: "", onSearch: fn() },
+  decorators: [
+    (Story) => (
+      <div className='max-w-[460px] bg-ink p-5'>
+        <Story />
+      </div>
+    ),
+  ],
 });
 
 export default meta;

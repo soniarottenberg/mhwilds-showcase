@@ -8,6 +8,14 @@ export const elementLabels: Record<Element, string> = {
   dragon: "Dragon",
 };
 
+export const elementColors: Record<Element, string> = {
+  fire: "text-element-fire",
+  water: "text-element-water",
+  thunder: "text-element-thunder",
+  ice: "text-element-ice",
+  dragon: "text-element-dragon",
+};
+
 export const speciesLabels: Record<string, string> = {
   amphibian: "Amphibien",
   "bird-wyvern": "Wyverne rapace",

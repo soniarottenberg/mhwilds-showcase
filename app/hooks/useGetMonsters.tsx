@@ -13,5 +13,6 @@ export function useGetMonsters() {
   return useQuery({
     queryKey: ["monsters"],
     queryFn: getMonsters,
+    retry: 1,
   });
 }

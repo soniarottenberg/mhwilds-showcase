@@ -1,5 +1,6 @@
 import classNames from "classnames";
 import Image from "next/image";
+import Link from "next/link";
 import { Element, elementIcons } from "@/components/icons/elements";
 import { anton } from "@/fonts";
 import { getHabitatSrc, getRenderSrc } from "./assets";
@@ -18,7 +19,13 @@ const getNameSize = (name: string) => {
   return `${Math.min(27.8, 188 / longestWord, 55.6 / wordCount)}cqw`;
 };
 
-const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
+interface MonsterCardProps {
+  monster: MonsterProps;
+  /** Rend toute la carte cliquable. */
+  href?: string;
+}
+
+const MonsterCard = ({ monster, href }: MonsterCardProps) => {
   const habitatSrc = getHabitatSrc(monster);
   const renderSrc = getRenderSrc(monster);
   const elements = monster.weaknesses
@@ -28,7 +35,11 @@ const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
   return (
     <article
       lang='fr'
-      className='relative flex aspect-[302/442] w-full flex-col overflow-hidden rounded-2xl border border-parchment-line/15 bg-ink [container-type:inline-size]'
+      className={classNames(
+        "relative flex aspect-[302/442] w-full flex-col overflow-hidden rounded-2xl border border-parchment-line/15 bg-ink [container-type:inline-size]",
+        href &&
+          "transition hover:border-gold hover:shadow-[0_0_24px_rgba(224,178,82,0.35)] has-[:focus-visible]:outline has-[:focus-visible]:outline-[3px] has-[:focus-visible]:outline-gold motion-reduce:transition-none",
+      )}
     >
       {habitatSrc && (
         <div className='absolute -inset-3 blur-[2.5px]'>
@@ -71,7 +82,7 @@ const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
           {elements.length > 0 ? (
             <ul className='contents'>
               {elements.map((element) => (
-                <ElementWeaknessChip key={element} element={element} />
+                <ElementWeaknessChip key={element} element={element} compact={elements.length > 1} />
               ))}
             </ul>
           ) : (
@@ -79,6 +90,7 @@ const MonsterCard = ({ monster }: { monster: MonsterProps }) => {
           )}
         </div>
       </div>
+      {href && <Link href={href} aria-label={monster.name} className='absolute inset-0 z-10 outline-none' />}
     </article>
   );
 };

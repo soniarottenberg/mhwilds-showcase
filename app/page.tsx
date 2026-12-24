@@ -1,5 +1,5 @@
-import React from "react";
+import { redirect } from "next/navigation";
 
 export default function Page() {
-  return <h1 className='text-3xl font-bold text-blue-600'>Hello, Next.js!</h1>;
+  redirect("/monsters");
 }
